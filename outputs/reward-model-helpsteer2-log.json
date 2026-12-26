@@ -1,0 +1,89 @@
+{
+  "dataset": "helpsteer2",
+  "backbone": "gpt2 + LoRA",
+  "method": "RewardTrainer + bf16",
+  "training_time_minutes": 1.5,
+  "final_train_loss": 0.8176,
+  "final_val_loss": 0.692,
+  "final_val_accuracy": 0.5332,
+  "hyperparameters": {
+    "epochs": 1,
+    "batch_size": 16,
+    "learning_rate": 0.0002,
+    "max_length": 128,
+    "lora_rank": 16,
+    "lora_alpha": 32,
+    "precision": "bf16"
+  },
+  "training_log": [
+    {
+      "loss": 1.32835205078125,
+      "grad_norm": 26.527109146118164,
+      "learning_rate": 0.0001952045593203907,
+      "epoch": 0.1597444089456869,
+      "step": 50
+    },
+    {
+      "loss": 0.7994801330566407,
+      "grad_norm": 14.758359909057617,
+      "learning_rate": 0.0001662196114288037,
+      "epoch": 0.3194888178913738,
+      "step": 100
+    },
+    {
+      "loss": 0.7224423217773438,
+      "grad_norm": 4.977370738983154,
+      "learning_rate": 0.00011865386665291591,
+      "epoch": 0.4792332268370607,
+      "step": 150
+    },
+    {
+      "loss": 0.6958807373046875,
+      "grad_norm": 4.292303562164307,
+      "learning_rate": 6.585396692042113e-05,
+      "epoch": 0.6389776357827476,
+      "step": 200
+    },
+    {
+      "loss": 0.6947465515136719,
+      "grad_norm": 2.11403489112854,
+      "learning_rate": 2.263522436125729e-05,
+      "epoch": 0.7987220447284346,
+      "step": 250
+    },
+    {
+      "loss": 0.697400894165039,
+      "grad_norm": 7.257444381713867,
+      "learning_rate": 1.1245400514009351e-06,
+      "epoch": 0.9584664536741214,
+      "step": 300
+    },
+    {
+      "eval_loss": 0.6919872760772705,
+      "eval_accuracy": 0.5331695331695332,
+      "eval_runtime": 2.7713,
+      "eval_samples_per_second": 146.863,
+      "eval_steps_per_second": 9.382,
+      "epoch": 1.0,
+      "step": 313
+    },
+    {
+      "train_runtime": 87.5503,
+      "train_samples_per_second": 57.11,
+      "train_steps_per_second": 3.575,
+      "total_flos": 0.0,
+      "train_loss": 0.8175604305328271,
+      "epoch": 1.0,
+      "step": 313
+    },
+    {
+      "eval_loss": 0.6919872760772705,
+      "eval_accuracy": 0.5331695331695332,
+      "eval_runtime": 2.7427,
+      "eval_samples_per_second": 148.392,
+      "eval_steps_per_second": 9.48,
+      "epoch": 1.0,
+      "step": 313
+    }
+  ]
+}

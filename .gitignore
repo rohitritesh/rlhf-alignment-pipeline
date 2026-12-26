@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+dist/
+build/
+*.so
+
+# Virtual environments
+rlhf_env/
+venv/
+.venv/
+env/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Model weights and checkpoints (too large for git)
+models/
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# Cached datasets from Hugging Face (auto-downloaded)
+data/
+*.cache
+.cache/
+
+# Experiment tracking
+wandb/
+runs/
+*.tfevents*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs that get regenerated on each run
+*.log
+
+# OS files
+.DS_Store
+.Trash-*
+
+# NOTE: outputs/ and report/ are NOT ignored.
+# They contain evaluation results, plots, and sample text
+# that are part of the deliverables.

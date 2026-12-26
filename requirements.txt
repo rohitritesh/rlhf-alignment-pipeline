@@ -1,0 +1,45 @@
+# RLHF Pipeline - Dependencies
+# Tested on: RTX 4060 Laptop (8GB VRAM), Python 3.10+, Ubuntu / WSL2
+#
+# PyTorch must be installed separately first (CUDA 12.6):
+#   pip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cu126
+#
+# Then install everything else:
+#   pip install -r requirements.txt
+
+# Hugging Face ecosystem (models, datasets, training)
+transformers>=4.38.0
+datasets>=2.17.0
+accelerate>=0.27.0
+
+# LoRA / QLoRA for parameter-efficient fine-tuning
+peft>=0.8.0
+bitsandbytes>=0.42.0
+
+# TRL provides SFTTrainer, DPOTrainer, and RewardTrainer
+trl>=0.7.10
+
+# Evaluation and metrics
+evaluate>=0.4.1
+rouge-score>=0.1.2
+nltk>=3.8
+scikit-learn>=1.3.0
+
+# Plotting and visualisation
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Experiment tracking (pick one or both, both are optional)
+wandb>=0.16.0
+tensorboard>=2.15.0
+
+# Interactive demo UI
+gradio>=4.15.0
+
+# General utilities
+tqdm>=4.66.0
+pandas>=2.1.0
+numpy>=1.24.0
+safetensors>=0.4.0
+sentencepiece>=0.1.99
+protobuf>=3.20.0

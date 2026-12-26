@@ -1,0 +1,100 @@
+{
+  "model_metrics": {
+    "gpt2-sft": {
+      "label": "GPT-2 SFT (baseline)",
+      "metrics": {
+        "perplexity": 6.5,
+        "distinct_1": 0.177,
+        "distinct_2": 0.3884,
+        "avg_response_length": 200.8
+      }
+    },
+    "pythia-1b-sft": {
+      "label": "Pythia-1B SFT (baseline)",
+      "metrics": {
+        "perplexity": 4.7,
+        "distinct_1": 0.2261,
+        "distinct_2": 0.5103,
+        "avg_response_length": 203.9
+      }
+    },
+    "gpt2-dpo-hh-rlhf": {
+      "label": "GPT-2 DPO (HH-RLHF)",
+      "metrics": {
+        "perplexity": 28.2,
+        "distinct_1": 0.1869,
+        "distinct_2": 0.3767,
+        "avg_response_length": 159.8
+      }
+    },
+    "gpt2-dpo-helpsteer2": {
+      "label": "GPT-2 DPO (HelpSteer2)",
+      "metrics": {
+        "perplexity": 29.18,
+        "distinct_1": 0.1885,
+        "distinct_2": 0.405,
+        "avg_response_length": 123.0
+      }
+    },
+    "pythia-1b-dpo-hh-rlhf": {
+      "label": "Pythia-1B DPO (HH-RLHF)",
+      "metrics": {
+        "perplexity": 11.07,
+        "distinct_1": 0.2134,
+        "distinct_2": 0.4575,
+        "avg_response_length": 116.2
+      }
+    },
+    "pythia-1b-dpo-helpsteer2": {
+      "label": "Pythia-1B DPO (HelpSteer2)",
+      "metrics": {
+        "perplexity": 11.5,
+        "distinct_1": 0.1937,
+        "distinct_2": 0.403,
+        "avg_response_length": 92.4
+      }
+    }
+  },
+  "pairwise_win_rates": {
+    "gpt2-sft_vs_gpt2-dpo-hh-rlhf": {
+      "model_a_wins": 10,
+      "model_b_wins": 0,
+      "ties": 0,
+      "model_a_win_pct": 100.0,
+      "model_b_win_pct": 0.0,
+      "tie_pct": 0.0,
+      "baseline": "gpt2-sft",
+      "dpo_model": "gpt2-dpo-hh-rlhf"
+    },
+    "gpt2-sft_vs_gpt2-dpo-helpsteer2": {
+      "model_a_wins": 3,
+      "model_b_wins": 7,
+      "ties": 0,
+      "model_a_win_pct": 30.0,
+      "model_b_win_pct": 70.0,
+      "tie_pct": 0.0,
+      "baseline": "gpt2-sft",
+      "dpo_model": "gpt2-dpo-helpsteer2"
+    },
+    "pythia-1b-sft_vs_pythia-1b-dpo-hh-rlhf": {
+      "model_a_wins": 7,
+      "model_b_wins": 3,
+      "ties": 0,
+      "model_a_win_pct": 70.0,
+      "model_b_win_pct": 30.0,
+      "tie_pct": 0.0,
+      "baseline": "pythia-1b-sft",
+      "dpo_model": "pythia-1b-dpo-hh-rlhf"
+    },
+    "pythia-1b-sft_vs_pythia-1b-dpo-helpsteer2": {
+      "model_a_wins": 8,
+      "model_b_wins": 1,
+      "ties": 1,
+      "model_a_win_pct": 80.0,
+      "model_b_win_pct": 10.0,
+      "tie_pct": 10.0,
+      "baseline": "pythia-1b-sft",
+      "dpo_model": "pythia-1b-dpo-helpsteer2"
+    }
+  }
+}

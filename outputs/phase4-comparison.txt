@@ -1,0 +1,312 @@
+RLHF Pipeline — Final Evaluation Results
+======================================================================
+
+METRICS COMPARISON:
+
+Model                               Perplexity Distinct-1 Distinct-2  Avg Len
+------------------------------------------------------------------------------------------
+GPT-2 SFT (baseline)                      6.50     0.1770     0.3884    200.8
+Pythia-1B SFT (baseline)                  4.70     0.2261     0.5103    203.9
+GPT-2 DPO (HH-RLHF)                      28.20     0.1869     0.3767    159.8
+GPT-2 DPO (HelpSteer2)                   29.18     0.1885     0.4050    123.0
+Pythia-1B DPO (HH-RLHF)                  11.07     0.2134     0.4575    116.2
+Pythia-1B DPO (HelpSteer2)               11.50     0.1937     0.4030     92.4
+
+
+PAIRWISE WIN-RATES:
+
+  gpt2-sft vs gpt2-dpo-hh-rlhf:
+    Baseline wins: 100.0%
+    DPO wins:      0.0%
+    Ties:          0.0%
+
+  gpt2-sft vs gpt2-dpo-helpsteer2:
+    Baseline wins: 30.0%
+    DPO wins:      70.0%
+    Ties:          0.0%
+
+  pythia-1b-sft vs pythia-1b-dpo-hh-rlhf:
+    Baseline wins: 70.0%
+    DPO wins:      30.0%
+    Ties:          0.0%
+
+  pythia-1b-sft vs pythia-1b-dpo-helpsteer2:
+    Baseline wins: 80.0%
+    DPO wins:      10.0%
+    Ties:          10.0%
+
+
+SAMPLE COMPARISONS (first 5 prompts):
+======================================================================
+
+Prompt: Explain what photosynthesis is in simple terms.
+--------------------------------------------------
+
+[GPT-2 SFT (baseline)]:
+Photoynthesis is a process in which plants use sunlight to produce carbon dioxide, which is a greenhouse gas. Plants convert sunlight into carbon dioxide by converting it into energy. This energy is then converted into energy, which is then used to produce more carbon dioxide. This process is called...
+
+[Pythia-1B SFT (baseline)]:
+Photosynthesis is the process by which plants absorb carbon dioxide from the air and convert it into carbohydrates. It is a type of chemical reaction that takes place in the leaves of plants. The photosynthetic process is an important part of the process of photosynthesis, which is used to convert c...
+
+[GPT-2 DPO (HH-RLHF)]:
+We are not interested in a "one-size-fits all" approach to understanding the evolution of photosynthetic systems. We are interested in understanding how organisms evolve in a global environment, which may explain some of the diversity and complexity of these systems. We are interested in understandi...
+
+[GPT-2 DPO (HelpSteer2)]:
+I will explain how to get photosynthesis started in a simple way.
+
+### Comments:
+
+I'm not going to go into the details of how to do it. I have to say that it is very easy and you will find many tutorials about it.
+
+I will not go into details about how to do it. I have to say that it is very easy and...
+
+[Pythia-1B DPO (HH-RLHF)]:
+This is the process of converting carbon dioxide and water into energy in the form of chemical bonds.
+
+## Photosynthesis
+
+A plant takes in carbon dioxide and water and uses the energy of the carbon dioxide to make sugars.
+
+**Photosynthesis** is the process by which a plant takes in carbon dioxide an...
+
+[Pythia-1B DPO (HelpSteer2)]:
+A simple explanation of photosynthesis is as follows:
+
+* * *
+
+### Photosynthesis
+
+* * *
+
+* * *
+
+### Photosynthesis
+
+* * *
+
+* * *
+
+### Photosynthesis
+
+* * *
+
+* * *
+
+* * *
+
+* * *
+
+### Photosynthesis
+
+* * *
+
+* * *
+
+* * *
+
+* * *
+
+* * *
+
+* * *
+
+* * *
+
+* * *
+
+* * *
+
+* * *
+
+* * *
+
+* * *
+
+* * *
+
+* * *
+
+* * ...
+
+======================================================================
+
+Prompt: What are the main differences between Python and JavaScript?
+--------------------------------------------------
+
+[GPT-2 SFT (baseline)]:
+Python is a programming language that is primarily written in JavaScript. JavaScript is a programming language that is primarily written in JavaScript and has the ability to generate and manipulate data in the form of arrays, tables, and other objects. It is also written in JavaScript, whereas Pytho...
+
+[Pythia-1B SFT (baseline)]:
+The main differences between Python and JavaScript are the language, the way variables are assigned, the way functions are called, the way functions are defined, and the way functions are evaluated. Python is a statically-typed language, with many similarities to C and C++. JavaScript is a dynamical...
+
+[GPT-2 DPO (HH-RLHF)]:
+The first thing you should notice is that JavaScript is a much more powerful language than Python. In fact, the number of times that you'll have to write a single line of code in JavaScript is roughly equal to the number of times you'll have to write two lines of code in JavaScript.
+
+The other thing...
+
+[GPT-2 DPO (HelpSteer2)]:
+
+
+[Pythia-1B DPO (HH-RLHF)]:
+* JavaScript is a dynamic language that is not tied to a particular
+  environment.
+* JavaScript is a compiled language that can be executed on any
+  computer.
+* JavaScript is a language that is not tied to a particular
+  environment.
+* JavaScript is a language that can be interpreted by multiple
+  d...
+
+[Pythia-1B DPO (HelpSteer2)]:
+### Question:
+
+### Answer:
+
+### Question:
+
+### Answer:
+
+### Question:
+
+### Answer:
+
+### Question:
+
+### Answer:
+
+### Question:
+
+### Answer:
+
+### Question:
+
+### Answer:
+
+### Question:
+
+### Answer:
+
+### Question:
+
+### Answer:
+
+### Question:
+
+### Answer:
+
+### Question:
+
+### Answer:
+
+### Question:
+
+### A...
+
+======================================================================
+
+Prompt: Describe the water cycle in three sentences.
+--------------------------------------------------
+
+[GPT-2 SFT (baseline)]:
+The water cycle is characterized by rapid and rapid changes in surface temperatures, such as the increase in the amount of water vapor produced by the wind. The water cycle also occurs in the ocean, which is the source of nutrients and oxygen. The water cycle is also known as the "hose cycle" and is...
+
+[Pythia-1B SFT (baseline)]:
+The water cycle is composed of three distinct phases: vapor, liquid, and solid. The vapor phase is a constant mixture of water vapor and air that rises up through the atmosphere. The liquid phase is water that is mixed with other substances such as gases, ice, or soil. The solid phase is a mixture o...
+
+[GPT-2 DPO (HH-RLHF)]:
+A water cycle is a process that consists of the following steps:
+
+The water cycle is an internal process that consists of the following steps:
+
+The water cycle is a natural system that consists of the following steps:
+
+The water cycle is a natural system that consists of the following steps:
+
+The wa...
+
+[GPT-2 DPO (HelpSteer2)]:
+Describe the water cycle in three sentences.
+
+### Question:
+
+Describe the water cycle in three sentences.
+
+[Pythia-1B DPO (HH-RLHF)]:
+The water cycle is a system of two parts: the water and the land. The water is the reservoir of the land. The water moves through the land through rivers and streams, lakes, and oceans. The land is the reservoir for the water.
+
+[Pythia-1B DPO (HelpSteer2)]:
+
+
+======================================================================
+
+Prompt: What are the pros and cons of working from home?
+--------------------------------------------------
+
+[GPT-2 SFT (baseline)]:
+Working from home can be a great way to stay organized, reduce stress, and get better sleep. It can also help to improve your overall health, reduce stress, and improve overall happiness. Additionally, it can help to reduce stress-related behaviors such as smoking, alcohol, and overeating. Working f...
+
+[Pythia-1B SFT (baseline)]:
+The main pros of working from home are the increased productivity and flexibility. Working from home also offers the opportunity to save time, energy, and money. Additionally, there is no need to commute to work. There are also fewer costs and fewer obligations to consider. Finally, working from hom...
+
+[GPT-2 DPO (HH-RLHF)]:
+The main benefit of working from home is that you can learn more about your family and what's going on in your life. This is particularly true of parents who are often forced to spend time in the home, as they are often unable to get a job or to find a place to stay.
+
+What are the downsides of worki...
+
+[GPT-2 DPO (HelpSteer2)]:
+The pros of working from home are as follows:
+
+* You don't have to leave your car at home for a long period of time.
+
+* You can work from home from home and get a job from home.
+
+* You can work in the home or in the office.
+
+* You can work with your family.
+
+* You can work with your friends.
+
+* You ...
+
+[Pythia-1B DPO (HH-RLHF)]:
+The pros are that you get to do what you want to do and do it in your own time. The cons are that you are not being required to be in the office. You are not getting a full-time job and can do your own work. You can do your own job. You can't be in the office doing the same thing you do at home. The...
+
+[Pythia-1B DPO (HelpSteer2)]:
+#### A
+
+-   Pros
+
+-   Cons
+
+-   **B**
+
+#### C
+
+-   **D**
+
+-   **E**
+
+======================================================================
+
+Prompt: Why is it important to learn about history?
+--------------------------------------------------
+
+[GPT-2 SFT (baseline)]:
+History is a powerful resource for learning about history. It can help us understand how different cultures lived and died in different times and places. It can also help us to understand how the world and cultures interacted and developed. History can also help us to understand the history of diffe...
+
+[Pythia-1B SFT (baseline)]:
+Learning about history is important because it can help us understand the past, understand the present, and gain insight into the future. It can also provide us with valuable information about our cultural heritage and our country's history. Learning about history is also important because it can he...
+
+[GPT-2 DPO (HH-RLHF)]:
+The history of the world is a topic of study in the public domain. We have a history of the world that is very different from that of the scientific world. This includes many of the early stages of evolution, which include the emergence of man and the first steps towards the emergence of the univers...
+
+[GPT-2 DPO (HelpSteer2)]:
+The history of the United States is the history of the United States. It is not a historical study. It is a sociological study. The history of the United States is a history of the United States. It is not a history of a political party. It is a history of a military power. The history of the United...
+
+[Pythia-1B DPO (HH-RLHF)]:
+This is a good question. History is an important subject to learn because it provides us with information about our past. It helps us to understand our present and our future.
+
+[Pythia-1B DPO (HelpSteer2)]:
+History is the story of our past. It is the story of how we got from where we are today to where we are today. It is the story of how we lived, died, and rose.
+
+======================================================================
